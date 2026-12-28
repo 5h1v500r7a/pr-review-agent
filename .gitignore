@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+*.sqlite
+*.sqlite-*
+out/
+evals/results.json
+evals/results_run1.json
